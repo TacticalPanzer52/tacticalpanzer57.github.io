@@ -8,11 +8,11 @@
 }
 
 .darkmode {
-    --base-color: #082745;
-    --base-variant: #204972;
-    --base-variant-2: #001529;
-    --text-color: white;
-    --secondary-text: lightgray;
+    --base-color: #202020;
+    --base-variant: #303030;
+    --base-variant-2: #101010;
+    --text-color: #303030;
+    --secondary-text: #909090;
     --accent-color: #920016;
 }
 
