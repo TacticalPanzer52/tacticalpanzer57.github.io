@@ -39,12 +39,12 @@
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(100, 1fr));
     grid-auto-columns: auto;
-    background-color: yellow;
+    background-color: purple;
     padding: 10px;
 }
 
 .container div {
-    background-color: green;
+    background-color: pink;
     border: 1px red;
     padding: 10px;
     font-size: 15px;
