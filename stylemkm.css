@@ -48,7 +48,7 @@
     border: 10px transparent;
     padding: 10px;
     font-size: 15px;
-    color: var(--text-color);
+    color: var(--secondary-text);
     font-weight: bold;
     text-align: center;
 }
