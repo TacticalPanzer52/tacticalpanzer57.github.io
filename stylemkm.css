@@ -111,6 +111,15 @@ nav ul li a {
     top: 0;
 }
 
+nav2 ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: left;
+    background-color: var(--base-color);
+    margin: 0;
+}
+
 section {
     color: var(--secondary-text);
     text-align: center;
