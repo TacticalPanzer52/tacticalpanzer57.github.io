@@ -35,6 +35,21 @@
     fill: var(--base-variant-2);
 }
 
+.container {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    background-color: yellow;
+    padding: 10px;
+}
+
+.container div {
+    background-color: green;
+    border: 1px red;
+    padding: 10px;
+    font-size: 15px;
+    text-align: center;
+}
+
 body {
     font-family: 'Trebuchet MS', sans-serif;
     margin: 0;
