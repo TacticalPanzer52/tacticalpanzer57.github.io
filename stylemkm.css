@@ -154,8 +154,12 @@ section3 {
     color: var(--secondary-text);
     text-align: left;
     font-weight: bolder;
-    background-color: var(--base-variant);
-    padding: 5%;
+    background-color:  var(--base-variant);
+    padding: 1%;
+    height: auto;
+    min-height: 100%;
+    display: flow;
+    padding-bottom: 20px;
 }
 
 footer {
