@@ -120,6 +120,19 @@ nav2 ul {
     margin: 0;
 }
 
+nav2 ul li {
+    margin: 0;
+    padding: 0;
+    background-color: var(--base-color);
+}
+
+nav2 ul li a {
+    color: var(--secondary-text);
+    padding: 0.5rem;
+    display: block;
+    top: 0;
+}
+
 section {
     color: var(--secondary-text);
     text-align: center;
